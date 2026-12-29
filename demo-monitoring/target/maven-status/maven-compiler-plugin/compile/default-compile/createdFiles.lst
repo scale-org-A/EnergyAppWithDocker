@@ -1,0 +1,12 @@
+ro/tuc/repository/MonitoringRepository.class
+ro/tuc/listener/SyncListener.class
+ro/tuc/repository/LocalUserRepository.class
+ro/tuc/entities/Monitoring.class
+ro/tuc/entities/HourlyConsumption.class
+ro/tuc/Main.class
+ro/tuc/listener/MeasureListener.class
+ro/tuc/entities/LocalUser.class
+ro/tuc/service/MonitoringService.class
+ro/tuc/controller/MonitoringController.class
+ro/tuc/config/RabbitConfig.class
+ro/tuc/repository/HourlyConsumptionRepository.class

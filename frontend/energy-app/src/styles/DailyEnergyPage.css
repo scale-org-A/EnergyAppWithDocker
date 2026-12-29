@@ -1,0 +1,122 @@
+.device-select-wrapper {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    width: 250px;
+}
+
+.device-label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #6a0dad;
+}
+
+.device-select {
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    appearance: none;
+    background-color: #fff;
+    background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20width%3D'10'%20height%3D'6'%20viewBox%3D'0%200%2010%206'%20xmlns%3D'http%3A//www.w3.org/2000/svg'%3E%3Cpath%20d%3D'M0%200l5%206%205-6H0z'%20fill%3D'%236a0dad'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 10px 6px;
+    cursor: pointer;
+}
+
+.device-select:focus {
+    outline: none;
+    border-color: #6a0dad;
+    box-shadow: 0 0 5px rgba(106, 13, 173, 0.5);
+}
+
+.date-picker-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 2px 5px;
+    background: #fff;
+}
+
+.date-input {
+    border: none;
+    outline: none;
+    padding: 5px;
+    font-size: 14px;
+    width: 120px;
+}
+
+.calendar-btn {
+    background-color: #6a0dad;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.calendar-btn:hover {
+    background-color: #7d1fcf;
+}
+
+.date-picker-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border: 1px solid #6a0dad;
+    border-radius: 8px;
+    padding: 4px 8px;
+    background: #fff;
+    transition: 0.2s;
+}
+
+.date-picker-wrapper:hover {
+    border-color: #9b5de5;
+}
+
+.date-input {
+    border: none;
+    outline: none;
+    padding: 6px;
+    font-size: 15px;
+    flex: 1;
+    min-width: 110px;
+    color: #250042;
+}
+
+.calendar-btn {
+    background-color: #6a0dad;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 7px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+}
+
+.calendar-btn:hover {
+    background-color: #8c1fe8;
+}
+
+/* Optional - stilizează pop-up-ul datepicker */
+.react-datepicker {
+    border: 1px solid #6a0dad !important;
+}
+
+.react-datepicker__header {
+    background-color: #6a0dad !important;
+    color: white !important;
+}
+
+.react-datepicker__day--selected {
+    background-color: #6a0dad !important;
+}

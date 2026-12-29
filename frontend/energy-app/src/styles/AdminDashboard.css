@@ -1,0 +1,246 @@
+.admin-dashboard {
+    display: flex;
+    min-height: 100vh;
+    background-color: #1a0033;
+    color: white;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #2a004d;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
+    box-shadow: 2px 0 8px rgba(0,0,0,0.2);
+}
+
+.sidebar-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.sidebar-header h3 {
+    margin: 5px 0;
+    font-size: 20px;
+    color: #e0d7ff;
+}
+
+.sidebar-header p {
+    margin: 0;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.sidebar-btn {
+    display: block;
+    width: 100%;
+    padding: 12px 20px;
+    margin-bottom: 10px;
+    background-color: #42006C;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.2s ease;
+}
+
+.sidebar-btn:hover {
+    width: 100%;
+    background-color: #6a0dad;
+    transform: scale(1.02);
+}
+
+.sidebar-btn.logout {
+    margin-top: auto;
+    margin-bottom: 50px;
+    background: lavender;
+}
+
+.sidebar-btn.logout:hover {
+    background: lavender;
+}
+
+
+.admin-content h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #e0d7ff;
+    border-bottom: 2px solid #6a0dad;
+    padding-bottom: 8px;
+}
+
+.admin-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+.admin-content::-webkit-scrollbar-thumb {
+    background-color: #6a0dad;
+    border-radius: 8px;
+}
+
+.admin-content::-webkit-scrollbar-track {
+    background-color: #250042;
+}
+
+.admin-content table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #fff;
+    color: #333;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.admin-content th {
+    background-color: #6a0dad;
+    color: white;
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 600;
+}
+
+.admin-content td {
+    padding: 12px 15px;
+    background-color: #fdfdfd;
+    border-bottom: 1px solid #eee;
+}
+
+.admin-content tr:nth-child(even) td {
+    background-color: #f7f7f7;
+}
+
+.admin-content tr:hover td {
+    background-color: #eaeaea;
+    transition: background-color 0.3s ease;
+}
+
+.admin-content table tr:first-child th:first-child {
+    border-top-left-radius: 12px;
+}
+
+.admin-content table tr:first-child th:last-child {
+    border-top-right-radius: 12px;
+}
+
+.admin-content table tr:last-child td:first-child {
+    border-bottom-left-radius: 12px;
+}
+
+.admin-content table tr:last-child td:last-child {
+    border-bottom-right-radius: 12px;
+}
+
+.users-admin {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    height: 50px;
+    width: 50px;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    width: 400px;
+    max-width: 90%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    color: rebeccapurple;
+}
+
+.modal-content label {
+    font-weight: bold;
+    margin-top: 5px;
+    color: rebeccapurple;
+}
+
+.modal-content h3 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: rebeccapurple;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.modal-content input {
+    padding: 8px 10px;
+    font-size: 14px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.save-btn {
+    background-color: rebeccapurple;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cancel-btn {
+    background-color: lavender;
+    color: rebeccapurple;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.header-with-add {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.add-btn {
+    background-color: #6a0dad;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+.add-btn:hover {
+    background-color: #7d1fcf;
+    transform: scale(1.05);
+}

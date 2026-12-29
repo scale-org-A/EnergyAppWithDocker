@@ -1,0 +1,8 @@
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-device/src/main/java/ro/tuc/DemoApplication.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-device/src/main/java/ro/tuc/config/SecurityConfig.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-device/src/main/java/ro/tuc/controllers/DeviceController.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-device/src/main/java/ro/tuc/dtos/DeviceDTO.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-device/src/main/java/ro/tuc/entities/Device.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-device/src/main/java/ro/tuc/repositories/DeviceRepository.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-device/src/main/java/ro/tuc/services/DeviceService.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-device/src/main/java/ro/tuc/services/DeviceServiceImplementation.java

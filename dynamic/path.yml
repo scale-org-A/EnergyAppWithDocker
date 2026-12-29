@@ -1,0 +1,125 @@
+http:
+  routers:
+    frontend-router:
+      rule: "Host(`localhost`)"
+      entryPoints:
+        - web
+      service : frontend-service
+
+    auth-api:
+      rule: "Host(`localhost`) && PathPrefix(`/auth-microservices`)"
+      entryPoints:
+        - web
+      middlewares:
+        - cors-allow-all
+        - auth-strip-prefix
+      service: auth-service
+
+    users-api:
+      rule: "Host(`localhost`) && PathPrefix(`/user-microservices`)"
+      entryPoints:
+        - web
+      middlewares:
+        - cors-allow-all
+        - user-strip-prefix
+        - my-jwt-middleware
+      service: user-service
+
+    devices-api:
+      rule: "Host(`localhost`) && PathPrefix(`/device-microservices`)"
+      entryPoints:
+        - web
+      middlewares:
+        - cors-allow-all
+        - device-strip-prefix
+        - my-jwt-middleware
+      service: device-service
+
+    monitoring-api:
+      rule: "Host(`localhost`) && PathPrefix(`/monitoring-microservices`)"
+      entryPoints:
+        - web
+      middlewares:
+        - cors-allow-all
+        - monitoring-strip-prefix
+      service: monitoring-service
+
+#    monitoring-swagger:
+#      rule: "Host(`localhost`) && (PathPrefix(`/monitoring-microservices/swagger-ui`) || PathPrefix(`/monitoring-microservices/v3`))"
+#      entryPoints:
+#        - web
+#      middlewares:
+#        - cors-allow-all
+#      service: monitoring-service
+
+  middlewares:
+    cors-allow-all:
+      headers:
+        accessControlAllowMethods:
+          - "GET"
+          - "OPTIONS"
+          - "PUT"
+          - "POST"
+          - "DELETE"
+          - "OPTIONS"
+        accessControlAllowOriginList:
+          - "http://localhost:3000"
+        accessControlAllowHeaders:
+          - "*"
+        accessControlAllowCredentials: true
+        addVaryHeader: true
+
+    my-jwt-middleware:
+      plugin:
+        jwt-middleware:
+#          secret: "m6AlbnFzbCYyYW6BIGdlbmVyYXRlZCBrZXkgZm9yIIIIc3Rpbmc="
+          secret: "super-secret-key-for-hs256-auth-123456789"
+          proxyHeaderName: injectedPayload
+          authHeader: Authorization
+          headerPrefix: Bearer
+
+    auth-strip-prefix:
+      stripPrefix:
+        prefixes:
+          - "/auth-microservices"
+
+    user-strip-prefix:
+      stripPrefix:
+        prefixes:
+          - "/user-microservices"
+
+    device-strip-prefix:
+      stripPrefix:
+        prefixes:
+          - "/device-microservices"
+
+    monitoring-strip-prefix:
+      stripPrefix:
+        prefixes:
+          - "/monitoring-microservices"
+
+  services:
+    auth-service:
+      loadBalancer:
+        servers:
+          - url: "http://spring-demo:8083"
+
+    user-service:
+      loadBalancer:
+        servers:
+          - url: "http://spring-demo-user:8082"
+
+    device-service:
+      loadBalancer:
+        servers:
+          - url: "http://spring-demo-device:8081"
+
+    frontend-service:
+      loadBalancer:
+        servers:
+          - url: "http://energy-frontend:80"
+
+    monitoring-service:
+      loadBalancer:
+        servers:
+          - url: "http://spring-demo-monitoring:8084"

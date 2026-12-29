@@ -1,0 +1,12 @@
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-monitoring/src/main/java/ro/tuc/Main.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-monitoring/src/main/java/ro/tuc/config/RabbitConfig.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-monitoring/src/main/java/ro/tuc/controller/MonitoringController.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-monitoring/src/main/java/ro/tuc/entities/HourlyConsumption.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-monitoring/src/main/java/ro/tuc/entities/LocalUser.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-monitoring/src/main/java/ro/tuc/entities/Monitoring.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-monitoring/src/main/java/ro/tuc/listener/MeasureListener.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-monitoring/src/main/java/ro/tuc/listener/SyncListener.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-monitoring/src/main/java/ro/tuc/repository/HourlyConsumptionRepository.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-monitoring/src/main/java/ro/tuc/repository/LocalUserRepository.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-monitoring/src/main/java/ro/tuc/repository/MonitoringRepository.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-monitoring/src/main/java/ro/tuc/service/MonitoringService.java

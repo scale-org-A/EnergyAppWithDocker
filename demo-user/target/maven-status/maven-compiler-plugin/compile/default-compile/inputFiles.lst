@@ -1,0 +1,11 @@
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-user/src/main/java/ro/tuc/DemoApplication.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-user/src/main/java/ro/tuc/config/SecurityConfig.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-user/src/main/java/ro/tuc/controllers/UserController.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-user/src/main/java/ro/tuc/dtos/UserDTO.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-user/src/main/java/ro/tuc/dtos/UserRequestDTO.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-user/src/main/java/ro/tuc/dtos/UserResponseDTO.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-user/src/main/java/ro/tuc/dtos/UserUpdateDTO.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-user/src/main/java/ro/tuc/entities/User.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-user/src/main/java/ro/tuc/mapper/UserMapper.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-user/src/main/java/ro/tuc/repositories/UserRepository.java
+/Users/Bacisor_Miruna/Desktop/SD/DS2025_30644_Bacisor_MirunaRoxana_Assig1/demo-user/src/main/java/ro/tuc/services/UserService.java

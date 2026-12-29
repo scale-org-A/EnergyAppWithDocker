@@ -1,0 +1,14 @@
+ro/tuc/services/DeviceService.class
+ro/tuc/config/OpenApiConfig.class
+ro/tuc/services/JWTService.class
+ro/tuc/repositories/DeviceRepository.class
+ro/tuc/entities/Device$DeviceBuilder.class
+ro/tuc/services/DeviceServiceImplementation.class
+ro/tuc/dtos/DeviceDTO.class
+ro/tuc/config/JwtFilter.class
+ro/tuc/controllers/DeviceController.class
+ro/tuc/dtos/DeviceDTO$DeviceDTOBuilder.class
+ro/tuc/entities/UserDeviceDetails.class
+ro/tuc/entities/Device.class
+ro/tuc/config/SecurityConfig.class
+ro/tuc/DemoApplication.class

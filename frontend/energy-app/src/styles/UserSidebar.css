@@ -1,0 +1,22 @@
+
+
+.sidebar .sidebar-btn {
+    width: 60%;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background-color: transparent;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: center;
+}
+
+.sidebar .sidebar-btn:hover {
+    background-color: #42006c;
+    transform: scale(1.05);
+}

@@ -1,0 +1,169 @@
+services:
+  db:
+    image: mysql:8
+    container_name: mysql-db
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: MirunaB2024
+      MYSQL_DATABASE: credentials
+    ports:
+      - "3307:3306"
+    volumes:
+      - my-db:/var/lib/mysql
+    networks:
+      - demo_net
+
+  db-users:
+    image: mysql:8
+    container_name: mysql-users
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: MirunaB2024
+      MYSQL_DATABASE: users
+    ports:
+      - "3308:3306"
+    volumes:
+      - db-users-data:/var/lib/mysql
+    networks:
+      - demo_net
+
+  db-devices:
+    image: mysql:8
+    container_name: mysql-devices
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: MirunaB2024
+      MYSQL_DATABASE: devices
+    ports:
+      - "3309:3306"
+    volumes:
+      - db-devices-data:/var/lib/mysql
+    networks:
+      - demo_net
+
+  db-monitoring:
+    image: mysql:8
+    container_name: mysql-monitoring
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: MirunaB2024
+      MYSQL_DATABASE: monitoring
+    ports:
+      - "3310:3306"
+    volumes:
+      - db-monitoring-data:/var/lib/mysql
+    networks:
+      - demo_net
+
+  spring-demo:
+    build:
+      context: ./demo
+      dockerfile: Dockerfile
+    container_name: spring-demo
+    environment:
+      DB_IP: db
+      DB_PORT: 3306
+      DB_USER: root
+      DB_PASSWORD: MirunaB2024
+      DB_DBNAME: credentials
+    ports:
+      - "8083:8083"
+    networks:
+      - demo_net
+
+  spring-demo-user:
+    build:
+      context: ./demo-user
+      dockerfile: Dockerfile
+    container_name: spring-demo-user
+    environment:
+      DB_IP: db-users
+      DB_PORT: 3306
+      DB_USER: root
+      DB_PASSWORD: MirunaB2024
+      DB_DBNAME: users
+    ports:
+      - "8082:8082"
+    networks:
+      - demo_net
+
+  spring-demo-device:
+    build:
+      context: ./demo-device
+      dockerfile: Dockerfile
+    container_name: spring-demo-device
+    environment:
+      DB_IP: db-devices
+      DB_PORT: 3306
+      DB_USER: root
+      DB_PASSWORD: MirunaB2024
+      DB_DBNAME: devices
+    ports:
+      - "8081:8081"
+    networks:
+      - demo_net
+
+  spring-demo-monitoring:
+    build:
+      context: ./demo-monitoring
+      dockerfile: Dockerfile
+    container_name: spring-demo-monitoring
+    environment:
+      DB_IP: db-monitoring
+      DB_PORT: 3306
+      DB_USER: root
+      DB_PASSWORD: MirunaB2024
+      DB_DBNAME: monitoring
+      SPRING_RABBITMQ_ADDRESSES: amqps://puyaqzam:Gu5VpJJQgKNvxxAz8YVz_Ria3mRopa38@gull.rmq.cloudamqp.com/puyaqzam
+      SPRING_RABBITMQ_SSL_ENABLED: "true"
+    ports:
+      - "8084:8084"
+    networks:
+      - demo_net
+
+  energy-frontend:
+    build:
+      context: ./frontend/energy-app
+      dockerfile: Dockerfile
+    container_name: energy-frontend
+    restart: always
+    networks:
+      - demo_net
+
+  reverse-proxy:
+    image: traefik:v3.1
+    container_name: traefik
+    restart : always
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./traefik.yml:/etc/traefik/traefik.yml
+      - ./dynamic:/etc/traefik/dynamic
+      - ./logs:/var/log/traefik
+    ports:
+      - "80:80"
+      - "8080:8080"
+    networks:
+      - demo_net
+
+  simulator:
+    build:
+      context: ./simulator
+      dockerfile: Dockerfile
+    container_name: simulator
+    environment:
+      SPRING_RABBITMQ_ADDRESSES: amqps://puyaqzam:Gu5VpJJQgKNvxxAz8YVz_Ria3mRopa38@gull.rmq.cloudamqp.com/puyaqzam
+      SPRING_RABBITMQ_SSL_ENABLED: "true"
+    networks:
+      - demo_net
+
+volumes:
+  my-db:
+  db-users-data:
+  db-devices-data:
+  db-monitoring-data:
+  traefik:
+
+networks:
+  demo_net:
+    external: true
+    driver: bridge

@@ -1,0 +1,26 @@
+.devices-table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+}
+
+.devices-table th,
+.devices-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.devices-table th {
+    background: #42006C;
+    color: white;
+}
+
+.devices-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.devices-table tr:hover {
+    background-color: #ddd;
+}
